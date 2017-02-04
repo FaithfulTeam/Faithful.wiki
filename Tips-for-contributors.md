@@ -1,4 +1,4 @@
-About basics:
+## ## ## ## ## ## ## About basics:
 - The textures should be like the original but in x32
 - If you do not like the textures created by you, try to make it better once again
 - Draw textures yourself by hand without using filters to practise your skill
