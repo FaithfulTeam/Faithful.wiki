@@ -3,6 +3,7 @@
 - If you do not like the textures you created, try to make it better once again.
 - Draw textures yourself by hand without using any filters.
 - I recommend to use "Aseprite" as a main texture drawing program.
+- If the line before resizing in a single pixel after that it should be in a single pixel too, not a 2x2 pixel square.
 
 ### About edges:
 - After resize edges should be in a single pixel.
